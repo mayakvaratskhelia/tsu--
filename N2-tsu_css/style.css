@@ -1,0 +1,63 @@
+/* all elements */
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    
+     /* სურათის შექმნა ბექგრაუნდში */
+    /* background-color: rgba(255, 0, 0, 0.6); */
+  background-image: url(3.jpg);
+  background-repeat: no-repeat;
+  background-color: rgba(137, 41, 41, 0.6);
+  /* opacity: 80px; */
+  /* background-size: cover; */
+  background-size: 100% 2000%;
+  /* pirveli sigane da meore sigane  */
+  color: rgb(255, 0, 0);
+  background-position: center;
+
+ 
+}
+.header{
+margin-left: 45%;
+}
+/* გამჭირვალე თუ გვინდა იყოს მაშინ rgba (235, 171, 171, 0.5 ) */
+.submit{
+    /* background-color: rgb(228, 211, 220); */
+    background-image: url(1.jpeg);
+    width: 300px;
+    /* sigane */
+    height: 50px;
+    /* simagle */
+    color: aliceblue;
+     border: 2px solid rgb(246, 0, 0);
+     margin: 0 auto;
+     padding: 20px;
+     display: block;
+     /* margin o auto  display block ეს ცენტრავს ღილაკს  */
+     
+     /* display: flex;
+     text-align: center;
+     justify-content: center; */
+     /* ტექს ვრაპ ცენტრავს . */
+
+}
+/* ღილაკს დავაკავშირე შევუცვალე ფერი და მივუთითე პედინგი და მერჯინი ამით ზომები შევუცვალე
+ავე ფერი მივუთითე შიგნით ტექსტს */
+/* . კლასის არის წერტილი დამაკავშირებელი აიდის არის # */
+/* margin- საზღვრები */
+/* pedding-  */
+
+/* აქ არის სხვადასხვა ზომებით დაშორება როგორ კეთდება */
+/* {
+    - margin: 10px; — ოთხივე მხარეს 10px.
+- margin: 10px 20px; — ზედა/ქვედა 10px, მარცხენა/მარჯვენა 20px.
+- margin: 10px 20px 30px; — ზედა 10px, გვერდები 20px, ქვედა 30px.
+- margin: 0 auto; — ჰორიზონტალურად გაცენტრება (მაგალითად, ღილაკის ან კონტეინერის).
+} */
+ /* * {
+ ესე იწერება დიზაინში
+    margin: 10px 20px 30px 40px;
+} */

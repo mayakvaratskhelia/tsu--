@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N1 ლექცია</title>
+    <link rel="shortcut icon" href="1.png" type="image/x-icon">
+<!-- ეს არის ზემოთ აიქონის დამატების შესაძლებლობის ლინკი -->
+</head>
+<body>
+    <center>
+       
+<!-- <header>
+    </header>
+    <section>
+
+    </section>
+    <section>
+
+    </section>
+    <footer>
+
+    </footer> -->
+
+<!--  action ექშენი არის როცა სად იგზავნება ნებისმიერი მონაცემები  მაგალითისთვის  არის ეს  -->
+    <form action="https://httpbin.org/post" method="POST" enctype="multipart/form-data">
+    <!-- რეგისტრაციის ფორმა -->
+    <form>
+      <label for="name">შეიყვანეთ სახელი:</label>
+      <br />
+      <input type="text" id="name" />
+      <br />
+
+      <label for="email">შეიყვანეთ მეილი:</label>
+      <br />
+      <input type="email" id="email" />
+      <br />
+
+      <label for="password">შეიყვანეთ პაროლი</label>
+      <br />
+      <input type="password" id="password" />
+
+      <br />
+      <label for="age">თქვენი ასაკი</label>
+      <br />
+      <input type="number" id="age" />
+
+      <br />
+      <label for="birth">დაბადების თარიღი</label>
+      <br />
+      <input type="date" id="birth" />
+
+      <br />
+      <label for="cv">ატვირთეთ რეზიუმე</label>
+      <input type="file" id="cv" accept="image/*" />
+<!-- აქამდე გასარჩევი  დეტალურდ -->
+
+<!-- აქ არის მოსანიშნი ველის განხილვა -->
+      <h3> სქესი : </h3>
+       <label for="female">ქალი</label>
+       <input type="radio" id="female" name="gender"/>
+       <label for="male">კაცი</label>
+       <input type="radio" id="male" name="gender">
+    
+
+     <!--აქ  შეგვიძლია სხვადასხვა  პროგრამის მონიშვნა   -->
+    <h3>რომელი პროგრამები იცით?</h3>
+    <input type="checkbox" id="word">
+    <label for="word">word</label>
+     <br />
+     <input type="checkbox" id="Excel">
+    <label for="Excel">Excel</label>
+     <br />
+     <input type="checkbox" id="photoshop">
+    <label for="photoshop">photoshop</label>
+     <br />
+     <input type="checkbox" id="indesign">
+    <label for="indesign">indesign</label>
+    <br />
+     <input type="checkbox" id="illustrator">
+    <label for="illustrator">illustrator</label>
+<!-- აქ მოვჩით -->
+
+<!-- აქ ვსწავლობთ მოსანიშნი ველის ნაწილს . მაგალითად მოვუყვანეთ 
+ სადაზღვეო კომპანია . -->
+<h3>აირჩიე  სადაზღვეო კომპანია</h3>
+<select name="company" id="///">
+    <option value="" disabled selected>  </option>     
+    <!-- ცარიელი როცა არის . საიტზე არ ჩანს ანუ ანრჩეული არაა  ... 
+     როცა disabled  როცა არჩევის უფლებას არ გვაძლევს -->
+    <option value="1" > დაზღვევა </option>
+    <option value="2" > იმედი </option>      
+    <option value="3" > ირაო </option>   
+    
+</select>
+<!-- -->
+<br />
+<br />
+<label for="company">აირჩიე  სადაზღვეო კომპანია</label>
+<select  name="company" id="company">
+    <br />
+    <option value="" disabled selected>  </option>     
+    <!-- ცარიელი როცა არის . საიტზე არ ჩანს ანუ ანრჩეული არაა  ... 
+     როცა disabled  როცა არჩევის უფლებას არ გვაძლევს -->
+    <option value="" > დაზღვევა </option>
+    <option value="" > იმედი </option>      
+    <option value="" > ირაო </option>   
+    <br />
+</select>
+
+<!-- აქ ვაკეთებთ ტექსტის ჩასაწერ ადგილს -->
+<br />
+<br />
+<label for="message"><h1>ჩემს შესახებ</h1></label>
+<br />
+<textarea name="message" id="message" cols="30" rows="10" placeholder="შეიყვანეთ თქვენი შეტყობინება"></textarea>
+<br />
+<input type="button" value="გაგზავნა" />
+<!-- ამას არ იყენებენ მაგრამ უნდა ვიცოდეთ 
+  -->
+<br />
+<!-- ღილაკებს აქვს სამი ტიპი ესენია submit, reset, button -->
+<button type="submit">დააჭირეთ</button>
+</form>
+</center>
+    
+</body>
+
+</html>
+

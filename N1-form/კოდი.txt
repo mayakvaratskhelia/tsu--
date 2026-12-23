@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="shortcut icon" href="./maxresdefault.jpg" type="image/x-icon" />
+  </head>
+  <body>
+    <!-- <header>
+    </header>
+    <section>
+
+    </section>
+    <section>
+
+    </section>
+    <footer>
+
+    </footer> -->
+    <!-- რეგისტრაციის ფორმა -->
+    <form>
+      <label for="name">შეიყვანეთ სახელი:</label>
+      <br />
+      <input type="text" id="name" />
+      <br />
+
+      <label for="email">შეიყვანეთ მეილი:</label>
+      <br />
+      <input type="email" id="email" />
+      <br />
+
+      <label for="password">შეიყვანეთ პაროლი</label>
+      <br />
+      <input type="password" id="password" />
+
+      <br />
+      <label for="age">თქვენი ასაკი</label>
+      <br />
+      <input type="number" id="age" />
+
+      <br />
+      <label for="birth">დაბადების თარიღი</label>
+      <br />
+      <input type="date" id="birth" />
+
+      <br />
+      <label for="cv">ატვირთეთ რეზიუმე</label>
+      <input type="file" id="cv" accept="image/*" />
+    </form>
+  </body>
+</html>
