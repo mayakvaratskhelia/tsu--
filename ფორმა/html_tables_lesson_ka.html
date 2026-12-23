@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML ცხრილები — სასწავლო მასალა</title>
+</head>
+<body>
+
+    <h1>HTML ცხრილები (Tables)</h1>
+
+    <p>
+        HTML-ში ცხრილი გამოიყენება ინფორმაციის მწკრივებად და სვეტებად
+        დასალაგებლად. ცხრილი იქმნება <code>&lt;table&gt;</code> ტეგით.
+    </p>
+
+    <h2>1. ცხრილის ძირითადი ტეგები</h2>
+
+    <ul>
+        <li><code>&lt;table&gt;</code> — ქმნის ცხრილს.</li>
+        <li><code>&lt;tr&gt;</code> — ქმნის ცხრილის ერთ მწკრივს (row).</li>
+        <li><code>&lt;th&gt;</code> — ქმნის სათაურის უჯრას (heading cell). ბრაუზერი მას ჩვეულებრივ მუქი შრიფტით აჩვენებს.</li>
+        <li><code>&lt;td&gt;</code> — ქმნის ჩვეულებრივ მონაცემის უჯრას (data cell).</li>
+    </ul>
+
+    <h3>მარტივი მაგალითი</h3>
+    <pre><code>&lt;table border="1"&gt;
+    &lt;tr&gt;
+        &lt;th&gt;სახელი&lt;/th&gt;
+        &lt;th&gt;ასაკი&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;ანა&lt;/td&gt;
+        &lt;td&gt;25&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+
+    <h2>2. უჯრების გაერთიანება — colspan</h2>
+
+    <p>
+        <code>colspan</code> აერთიანებს რამდენიმე სვეტს ჰორიზონტალურად.
+        მაგალითად, <code>colspan="2"</code> ნიშნავს, რომ უჯრა ორი სვეტის
+        სიგანეს დაიკავებს.
+    </p>
+
+    <pre><code>&lt;tr&gt;
+    &lt;th colspan="2"&gt;პირადი ინფორმაცია&lt;/th&gt;
+&lt;/tr&gt;</code></pre>
+
+    <p>
+        ამ მაგალითში სათაურის ერთი უჯრა ორი სვეტის ადგილს იკავებს.
+    </p>
+
+    <h2>3. უჯრების გაერთიანება — rowspan</h2>
+
+    <p>
+        <code>rowspan</code> აერთიანებს რამდენიმე მწკრივს ვერტიკალურად.
+        მაგალითად, <code>rowspan="2"</code> ნიშნავს, რომ უჯრა ორ მწკრივს
+        დაიკავებს.
+    </p>
+
+    <pre><code>&lt;tr&gt;
+    &lt;td&gt;ნინო&lt;/td&gt;
+    &lt;td rowspan="2"&gt;5 წელი&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;გიორგი&lt;/td&gt;
+&lt;/tr&gt;</code></pre>
+
+    <h2>4. ცხრილის დამატებითი ატრიბუტები</h2>
+
+    <ul>
+        <li><code>border="1"</code> — აჩვენებს ცხრილის ჩარჩოს. ეს სასწავლო მაგალითებში გამოსადეგია.</li>
+        <li><code>cellpadding="10"</code> — უჯრის შიგნით ტექსტსა და კიდეს შორის სივრცეს ამატებს.</li>
+        <li><code>width="80%"</code> — განსაზღვრავს ცხრილის სიგანეს.</li>
+    </ul>
+
+    <p>
+        შენიშვნა: <code>border</code>, <code>cellpadding</code> და
+        <code>width</code> ძველი HTML ატრიბუტებია. თანამედროვე ვებგვერდებში
+        მათ ნაცვლად, როგორც წესი, CSS გამოიყენება. ამ მასალაში ისინი
+        დატოვებულია მარტივი HTML სავარჯიშოსთვის.
+    </p>
+
+    <h2>5. სრული მაგალითი — New Employees Records</h2>
+
+    <p>ქვემოთ მოცემული კოდი ქმნის თანამშრომლების ცხრილს, რომელშიც გამოყენებულია colspan და rowspan.</p>
+
+    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Employees Records&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;table border="2" width="80%" cellpadding="15"&gt;
+
+    &lt;tr&gt;
+        &lt;th colspan="4"&gt;New Employees Records&lt;/th&gt;
+    &lt;/tr&gt;
+
+    &lt;tr&gt;
+        &lt;th&gt;Name&lt;/th&gt;
+        &lt;th colspan="2"&gt;Jobs&lt;/th&gt;
+        &lt;th&gt;Working Experience&lt;/th&gt;
+    &lt;/tr&gt;
+
+    &lt;tr&gt;
+        &lt;td&gt;John&lt;/td&gt;
+        &lt;td&gt;Software Engineer&lt;/td&gt;
+        &lt;td&gt;Data Analyst&lt;/td&gt;
+        &lt;td rowspan="2"&gt;5 Years&lt;/td&gt;
+    &lt;/tr&gt;
+
+    &lt;tr&gt;
+        &lt;td&gt;Ale&lt;/td&gt;
+        &lt;td colspan="2"&gt;Senior Web developer&lt;/td&gt;
+    &lt;/tr&gt;
+
+    &lt;tr&gt;
+        &lt;td&gt;Jack&lt;/td&gt;
+        &lt;td&gt;Junior Tech Writer&lt;/td&gt;
+        &lt;td&gt;Blogger&lt;/td&gt;
+        &lt;td&gt;6 Months&lt;/td&gt;
+    &lt;/tr&gt;
+
+&lt;/table&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+    <h2>6. როგორ წავიკითხოთ გაერთიანებები ამ მაგალითში?</h2>
+
+    <ol>
+        <li><code>colspan="4"</code> — პირველი სათაური ოთხივე სვეტს აერთიანებს.</li>
+        <li><code>colspan="2"</code> — „Jobs“ სათაური ორ სვეტს აერთიანებს.</li>
+        <li><code>rowspan="2"</code> — „5 Years“ უჯრა ორ მწკრივზე ვრცელდება.</li>
+        <li><code>colspan="2"</code> — „Senior Web developer“ ორ სვეტს აერთიანებს.</li>
+    </ol>
+
+    <h2>7. პრაქტიკული დავალება</h2>
+
+    <ol>
+        <li>შექმენი ახალი ფაილი სახელით <code>index.html</code>.</li>
+        <li>ჩასვი ზემოთ მოცემული სრული მაგალითი.</li>
+        <li>შეცვალე თანამშრომლების სახელები და სამუშაო პოზიციები.</li>
+        <li>დაამატე კიდევ ერთი თანამშრომელი.</li>
+        <li>სცადე სათაურის ორ ან სამ სვეტზე გაერთიანება <code>colspan</code>-ის გამოყენებით.</li>
+        <li>სცადე ერთი უჯრის ორ მწკრივზე გაერთიანება <code>rowspan</code>-ის გამოყენებით.</li>
+    </ol>
+
+    <h2>დასამახსოვრებელი</h2>
+
+    <p>
+        <strong>colspan</strong> — აერთიანებს სვეტებს ჰორიზონტალურად.<br>
+        <strong>rowspan</strong> — აერთიანებს მწკრივებს ვერტიკალურად.
+    </p>
+
+</body>
+</html>
